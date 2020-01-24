@@ -85,7 +85,8 @@ npm i winston
 cd ../..
 ./nodebb activate nodebb-plugin-openedx-discussion
 ```
-Running Nodebb:
+
+### Now run Nodebb:
 ```
 npm i grunt-cli
 npx grunt
