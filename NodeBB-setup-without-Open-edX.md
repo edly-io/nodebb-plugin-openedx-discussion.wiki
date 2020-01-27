@@ -40,7 +40,7 @@ cd ..
     "database": "mongo",
     "port": "<NODEBB-PORT eg: 4567 >",
     "mongo": {
-        "host": "<MONGODB-IP eg: http://127.0.0.1 >",
+        "host": "<MONGODB-IP eg: 127.0.0.1 >",
         "port": "<MONGODB-PORT eg: 27017 >",
         "username": "<MONGODB-USERNAME eg: nodebb >",
         "password": "<PASSWORD-OF-USER eg: password >",
