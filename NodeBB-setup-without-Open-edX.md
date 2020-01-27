@@ -10,7 +10,7 @@ Sometimes, developers need to use this NodeBB-Plugin along with NodeBB without s
 
 ### Configuring MongoDB:
 ```
-mongo
+mongo # You may need root user to login
 use nodebb
 db.createUser({user:"nodebb",pwd:"<ENTER-A-SECURE-PASSWORD eg: password>",roles:[{role:"readWrite",db:"nodebb"},{role:"clusterMonitor",db:"admin"}]})
 quit()
