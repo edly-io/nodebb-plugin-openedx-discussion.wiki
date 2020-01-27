@@ -86,6 +86,8 @@ npm i winston
 
 cd ../..
 ./nodebb activate nodebb-plugin-openedx-discussion
+
+./nodebb build
 ```
 
 ### Now run Nodebb:
