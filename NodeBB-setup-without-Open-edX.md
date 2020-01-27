@@ -63,9 +63,11 @@ ADMIN_USER=$(cat  << EOF
 EOF
 )
 
+cd NodeBB
 ./nodebb upgrade
 ./nodebb setup "$ADMIN_USER"
 ./nodebb build
+cd ..
 ```
 
 ### Link nodebb-plugin-openedx-discussion:
